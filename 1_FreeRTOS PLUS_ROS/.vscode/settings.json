@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "string.h": "c",
+        "limits": "c",
+        "type_traits": "c",
+        "task.h": "c",
+        "i2c.h": "c"
+    }
+}
